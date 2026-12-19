@@ -17,16 +17,14 @@ export const events: WeddingEvent[] = [
     particle: "rose",
     venue: "The Roman Palace Banquet, Sector 121, Parthala Brg, Chowk, Noida, UP, 201316",
     subEvents: [
-      { title: "Ghudchadi", details: "6:00 PM", location: "At Maharaja Agrasen Bhawan, Noida," },
-      { title: "Chadhat", details: "7:30 PM", location: "Near The Roman Palace, Noida" },
+      { title: "Baraat Swagat", details: "8:45 PM", location: "" },
       { title: "Dinner", details: "9:00 PM", location: "Ground Floor - Imperium, The Roman Palace, Noida" },
+      { title: "Bidaai", details: "", location: "Taaron Ki Chhaon Mein" },
     ],
   },
 ];
 export const venueDetails = [
-  { name:"Maharaja Agrasen Bhawan", address:"Maharaja Agrasen Samaj, Maharaja Agrasen Marg, Block A6, Sector 33, Noida, Uttar Pradesh – 201307",
-    mapUrl:map("Maharaja Agrasen Bhawan, Maharaja Agrasen Samaj, Maharaja Agrasen Marg, Block A6, Sector 33, Noida, Uttar Pradesh 201307"), note:"Ghudchadi" },
   { name:"The Roman Palace Banquet", address:"Sector 121, Parthala Brg, Chowk, Noida, UP, 201316",
     mapUrl:map("The Roman Palace Banquet, Sector 121, Parthala Brg, Chowk, Noida, UP, 201316"), note:"Wedding" },
 ];
-export const rsvpContacts = ["9811603807","8130286942","8800184598","8527503992"];
+export const rsvpContacts = ["9968673372","9599070470","8802110319"];
