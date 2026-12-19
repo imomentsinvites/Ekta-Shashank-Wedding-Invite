@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shashank and Ekta//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+DTSTAMP:20261219T132000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Shashank & Ekta - Wedding
+LOCATION:The Romania Palace Banquet, Ground Floor-Imperium, Sector 121, Noida, Uttar Pradesh 201316
+DESCRIPTION:Shashank & Ekta's wedding celebration.
+END:VEVENT
+END:VCALENDAR
