@@ -202,7 +202,7 @@ export default function App() {
       <section className="venue-scene" id="venue">
         <div className="venue-ornament" aria-hidden="true">✦</div>
         <span className="eyebrow" data-reveal>WE LOOK FORWARD TO WELCOMING YOU</span>
-        <h2 className="script-heading" data-reveal>The Venues</h2>
+        <h2 className="script-heading" data-reveal>The Venue</h2>
         <div className="venue-grid">
           {venueDetails.map((venue, index) => (
             <article className="venue-card" data-reveal key={venue.name} style={{ transitionDelay: `${index * 120}ms` }}>
