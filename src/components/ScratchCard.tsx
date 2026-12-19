@@ -3,10 +3,10 @@ import { useEffect, useRef, useState, type PointerEvent } from "react";
 // Wedding date: 25 February 2027.
 const GOOGLE_CALENDAR_URL = "https://calendar.google.com/calendar/render?" + new URLSearchParams({
   action: "TEMPLATE",
-  text: "Shashank & Ekta - Wedding",
+  text: "Ekta & Shashank - Wedding",
   dates: "20270225/20270226",
-  location: "The Romania Palace Banquet, Ground Floor-Imperium, Sector 121, Noida, Uttar Pradesh 201316",
-  details: "Shashank & Ekta's wedding celebration.",
+  location: "The Roman Palace Banquet, Ground Floor-Imperium, Sector 121, Noida, Uttar Pradesh 201316",
+  details: "Ekta & Shashank's wedding celebration.",
 }).toString();
 
 function saveTheDate() {
