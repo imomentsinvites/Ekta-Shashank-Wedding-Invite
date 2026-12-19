@@ -264,12 +264,12 @@ export default function App() {
         <div className="forever" data-reveal>Forever</div>
         <Countdown />
         <div className="finale-divider" data-reveal>✦ ✦ ✦</div>
-        <h3 className="closing-names" data-reveal>Shashank <span>&amp;</span> Ekta</h3>
+        <h3 className="closing-names" data-reveal>Ekta <span>&amp;</span> Shashank</h3>
         <p className="closing-date" data-reveal>25 FEBRUARY 2027</p>
         <Heart className="closing-heart" size={18} />
       </section>
 
-      <footer>MADE WITH LOVE · SHASHANK & EKTA</footer>
+      <footer>MADE WITH LOVE · EKTA & SHASHANK</footer>
       <a className="top-button" href="#top" aria-label="Back to top">↑</a>
     </main>
   );
